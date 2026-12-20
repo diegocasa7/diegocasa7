@@ -6,6 +6,10 @@ Quito, Ecuador
 
 Busco oportunidades para contribuir en proyectos de desarrollo backend.
 
+## Formación
+
+MBA en curso — Universidad Internacional de La Rioja (UNIR).
+
 ## Tecnologías
 
 Java · Spring Boot · Kafka
